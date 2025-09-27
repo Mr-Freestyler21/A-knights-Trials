@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjk64a5ak6wha"]
+
+[ext_resource type="Script" uid="uid://b14youm1o7cyq" path="res://scenes/count_down.gd" id="1_28sgd"]
+[ext_resource type="FontFile" uid="uid://0q2tpaghfflr" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_d6xyt"]
+
+[node name="CountDown" type="CanvasLayer"]
+script = ExtResource("1_28sgd")
+
+[node name="count" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -55.0
+offset_right = 80.0
+offset_bottom = 55.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_d6xyt")
+theme_override_font_sizes/font_size = 120
+text = "1"

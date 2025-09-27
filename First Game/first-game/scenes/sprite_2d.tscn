@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://d2m61cw3hgk0"]
+
+[ext_resource type="Texture2D" uid="uid://bjgf2spvcldpv" path="res://assets/sprites/pixel-heart.webp" id="1_k71pb"]
+
+[node name="Sprite2D" type="Sprite2D"]
+position = Vector2(-564.5, -570)
+scale = Vector2(0.117969, 0.109375)
+texture = ExtResource("1_k71pb")
